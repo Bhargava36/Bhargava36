@@ -33,7 +33,7 @@
   <img src="./divider.svg" width="100%" />
 </p>
 
-## 🚀 About Me & Experience
+##  About Me & Experience
 
 <img align="right" alt="Coding Animation" width="320" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
 
@@ -63,7 +63,7 @@ const bhargava = {
   <img src="./divider.svg" width="100%" />
 </p>
 
-## 🛠️ Tech Stack (3D Icon Grid)
+##  Tech Stack (3D Icon Grid)
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cs,java,js,ts,php,html,css&theme=dark" /><br/>
@@ -74,7 +74,7 @@ const bhargava = {
 </p>
 
 <details>
-<summary><b>⚡ View Full Categorized Badge Stack</b></summary>
+<summary><b> View Full Categorized Badge Stack</b></summary>
 <br/>
 
 - **Languages:** ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -90,19 +90,19 @@ const bhargava = {
   <img src="./divider.svg" width="100%" />
 </p>
 
-## 🌟 Featured Projects
+##  Featured Projects
 
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h3>🎓 SAC LMS Platform</h3>
+      <h3> SAC LMS Platform</h3>
       <p>A complete learning management system with exams, leaderboards, and faculty tools.</p>
       <a href="https://lms.aitamsac.in/">
         <img src="https://img.shields.io/badge/Live_Demo-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" />
       </a>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 WebFusionWorld</h3>
+      <h3> WebFusionWorld</h3>
       <p>Digital agency platform featuring clean UI/UX, smooth animations, and responsive pages.</p>
       <a href="https://webfusionworld.com/">
         <img src="https://img.shields.io/badge/Live_Demo-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" />
@@ -111,14 +111,14 @@ const bhargava = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏢 Avishkaar Corporate Website</h3>
+      <h3> Avishkaar Corporate Website</h3>
       <p>Modern corporate website built with professional branding and clean UI architecture.</p>
       <a href="https://avishkaar.co/">
         <img src="https://img.shields.io/badge/Live_Demo-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" />
       </a>
     </td>
     <td width="50%" valign="top">
-      <h3>⚖️ Grievance Management System</h3>
+      <h3> Grievance Management System</h3>
       <p>Full-stack complaint tracking and resolution system for streamlined issue handling.</p>
       <a href="https://github.com/Meghana00/Grievance-aitam">
         <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -132,7 +132,7 @@ const bhargava = {
   <img src="./divider.svg" width="100%" />
 </p>
 
-## ⚡ System Architecture Blueprint
+##  System Architecture Blueprint
 
 <p align="center">
   <img src="./architecture.svg" alt="Production Architecture Blueprint" width="100%" />
@@ -143,7 +143,7 @@ const bhargava = {
   <img src="./divider.svg" width="100%" />
 </p>
 
-## 🏆 3D Trophies & GitHub Analytics
+##  3D Trophies & GitHub Analytics
 
 <p align="center">
   <img src="./trophies.svg" alt="3D Trophies & Milestones" width="100%" />
@@ -170,7 +170,7 @@ const bhargava = {
   <img src="./divider.svg" width="100%" />
 </p>
 
-## 💬 Random Dev Quote
+##  Random Dev Quote
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
