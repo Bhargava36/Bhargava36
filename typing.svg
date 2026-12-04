@@ -1,0 +1,74 @@
+<svg width="900" height="74" viewBox="0 0 900 74" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="termBorder" x1="0" y1="0" x2="900" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.5" />
+    </linearGradient>
+    <linearGradient id="termBg" x1="0" y1="0" x2="900" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace;
+      font-size: 16.5px;
+      font-weight: 600;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes line1 {
+      0% { clip-path: inset(0 100% 0 0); opacity: 1; }
+      8%, 21% { clip-path: inset(0 0% 0 0); opacity: 1; }
+      24%, 100% { clip-path: inset(0 0% 0 0); opacity: 0; }
+    }
+    @keyframes line2 {
+      0%, 24% { clip-path: inset(0 100% 0 0); opacity: 0; }
+      25% { clip-path: inset(0 100% 0 0); opacity: 1; }
+      33%, 46% { clip-path: inset(0 0% 0 0); opacity: 1; }
+      49%, 100% { clip-path: inset(0 0% 0 0); opacity: 0; }
+    }
+    @keyframes line3 {
+      0%, 49% { clip-path: inset(0 100% 0 0); opacity: 0; }
+      50% { clip-path: inset(0 100% 0 0); opacity: 1; }
+      58%, 71% { clip-path: inset(0 0% 0 0); opacity: 1; }
+      74%, 100% { clip-path: inset(0 0% 0 0); opacity: 0; }
+    }
+    @keyframes line4 {
+      0%, 74% { clip-path: inset(0 100% 0 0); opacity: 0; }
+      75% { clip-path: inset(0 100% 0 0); opacity: 1; }
+      83%, 96% { clip-path: inset(0 0% 0 0); opacity: 1; }
+      99%, 100% { clip-path: inset(0 0% 0 0); opacity: 0; }
+    }
+    .t1 { animation: line1 16s linear infinite; }
+    .t2 { animation: line2 16s linear infinite; }
+    .t3 { animation: line3 16s linear infinite; }
+    .t4 { animation: line4 16s linear infinite; }
+    .cursor { animation: blink 0.8s step-end infinite; }
+  </style>
+
+  <!-- Terminal Pill -->
+  <rect x="2" y="2" width="896" height="70" rx="16" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.5" />
+
+  <!-- macOS Traffic Lights -->
+  <circle cx="28" cy="37" r="6" fill="#FF5F56" />
+  <circle cx="48" cy="37" r="6" fill="#FFBD2E" />
+  <circle cx="68" cy="37" r="6" fill="#27C93F" />
+
+  <!-- Prompt Symbol -->
+  <text x="98" y="42.5" fill="#38BDF8" class="mono">❯</text>
+
+  <!-- Typing Lines -->
+  <text x="120" y="42.5" fill="#E2E8F0" class="mono t1">Building production-grade full-stack apps &amp; scalable architectures</text>
+  <text x="120" y="42.5" fill="#A5F3FC" class="mono t2">Crafting clean UI/UX systems, APIs &amp; AI-powered digital products</text>
+  <text x="120" y="42.5" fill="#DDD6FE" class="mono t3">Building MR LogicLabs  •  Scaling WebFusionWorld projects</text>
+  <text x="120" y="42.5" fill="#FDE68A" class="mono t4">Ex-Tech Mahindra (Software Engineer)  •  Ex-Zemoso (SDE Intern)</text>
+
+  <!-- Blinking Cursor -->
+  <rect x="858" y="26" width="9" height="22" rx="2" fill="#38BDF8" class="cursor" />
+</svg>
+
