@@ -132,10 +132,21 @@ const bhargava = {
   <img src="./divider.svg" width="100%" />
 </p>
 
+## ⚡ System Architecture Blueprint
+
+<p align="center">
+  <img src="./architecture.svg" alt="Production Architecture Blueprint" width="100%" />
+</p>
+
+<!-- Animated Neon Pulse Divider -->
+<p align="center">
+  <img src="./divider.svg" width="100%" />
+</p>
+
 ## 🏆 3D Trophies & GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Bhargava36&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" />
+  <img src="./trophies.svg" alt="3D Trophies & Milestones" width="100%" />
 </p>
 
 <p align="center">
@@ -145,10 +156,6 @@ const bhargava = {
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Bhargava36&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Bhargava36&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </p>
 
 <!--
