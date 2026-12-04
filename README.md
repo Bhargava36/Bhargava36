@@ -1,13 +1,11 @@
-<!-- Animated 3D Wave Header -->
+<!-- High-End 3D Animated Hero Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:38bdf8&height=230&section=header&text=Bhargava%20Naidu%20Jaddu&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20M.Tech%20CS%20%E2%80%A2%20Ex-Tech%20Mahindra%20%26%20Zemoso&descAlignY=58&descSize=16" width="100%" />
+  <img src="./header.svg" alt="Bhargava Naidu Jaddu — Full-Stack Engineer" width="100%" />
 </p>
 
-<!-- Live Typing Animation -->
+<!-- Live Terminal Typing Animation -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+there+%F0%9F%91%8B+I'm+Bhargava+Naidu+Jaddu;Full-Stack+Engineer+%26+System+Architect;Building+Production-Grade+Scalable+Apps;Ex-Tech+Mahindra+%7C+Ex-Zemoso+Technologies;Building+MR+LogicLabs+%26+Scaling+WebFusionWorld" alt="Typing SVG" />
-  </a>
+  <img src="./typing.svg" alt="Typing Animation" width="88%" />
 </p>
 
 <!-- Socials & Profile Views -->
@@ -30,9 +28,9 @@
   <img src="https://komarev.com/ghpvc/?username=Bhargava36&color=38bdf8&style=for-the-badge&label=VIEWS" />
 </p>
 
-<!-- Animated Neon Divider -->
+<!-- Animated Neon Pulse Divider -->
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+  <img src="./divider.svg" width="100%" />
 </p>
 
 ## 🚀 About Me & Experience
@@ -60,9 +58,9 @@ const bhargava = {
 
 <br clear="right" />
 
-<!-- Animated Neon Divider -->
+<!-- Animated Neon Pulse Divider -->
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+  <img src="./divider.svg" width="100%" />
 </p>
 
 ## 🛠️ Tech Stack (3D Icon Grid)
@@ -87,9 +85,9 @@ const bhargava = {
 
 </details>
 
-<!-- Animated Neon Divider -->
+<!-- Animated Neon Pulse Divider -->
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+  <img src="./divider.svg" width="100%" />
 </p>
 
 ## 🌟 Featured Projects
@@ -129,9 +127,9 @@ const bhargava = {
   </tr>
 </table>
 
-<!-- Animated Neon Divider -->
+<!-- Animated Neon Pulse Divider -->
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+  <img src="./divider.svg" width="100%" />
 </p>
 
 ## 🏆 3D Trophies & GitHub Analytics
@@ -155,15 +153,14 @@ const bhargava = {
 
 <!--
   🔥 BONUS 3D ISOMETRIC CONTRIBUTION GRAPH:
-  GitHub does not render live WebGL/CSS 3D directly in Markdown, so to get a true 3D isometric contribution cube
-  (like https://github.com/yoshi389111/github-profile-3d-contrib), add a GitHub Action in your `Bhargava36/Bhargava36` repo
-  that generates `profile-3d-contrib/profile-night-rainbow.svg`, then uncomment the line below:
+  To get a true 3D isometric contribution cube (https://github.com/yoshi389111/github-profile-3d-contrib),
+  add the GitHub Action in your `Bhargava36/Bhargava36` repo and uncomment below:
   <p align="center"><img src="https://raw.githubusercontent.com/Bhargava36/Bhargava36/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" /></p>
 -->
 
-<!-- Animated Neon Divider -->
+<!-- Animated Neon Pulse Divider -->
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+  <img src="./divider.svg" width="100%" />
 </p>
 
 ## 💬 Random Dev Quote
@@ -174,6 +171,5 @@ const bhargava = {
 
 <!-- Animated 3D Wave Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:302b63,100:0f0c29&height=120&section=footer&text=I%20build%20products%20that%20work%20%E2%80%94%20and%20scale.&fontSize=20&fontColor=ffffff&fontAlignY=65" width="100%" />
+  <img src="./footer.svg" alt="I build products that work — and scale." width="100%" />
 </p>
-
